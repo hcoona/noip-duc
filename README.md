@@ -1,3 +1,11 @@
+> [!WARNING]
+> This unofficial mirror is archived and no longer maintained. Its source code
+> and tags, including the patched tags (those containing `hcoona`), remain
+> available here, and the `hcoona/noip-duc` Docker Hub images remain published;
+> none of them will receive updates or security fixes. Use the official
+> [No-IP Linux Dynamic Update Client](https://www.noip.com/support/knowledgebase/install-linux-3-x-dynamic-update-client-duc)
+> instead.
+
 No-IP Linux DUC 3
 =================
 
